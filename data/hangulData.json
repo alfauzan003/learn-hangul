@@ -1,0 +1,50 @@
+{
+    "consonants": [
+        { "hangul": "ㄱ", "roman": "g/k", "checked": true },
+        { "hangul": "ㄴ", "roman": "n", "checked": true },
+        { "hangul": "ㄷ", "roman": "d/t", "checked": true },
+        { "hangul": "ㄹ", "roman": "r/l", "checked": true },
+        { "hangul": "ㅁ", "roman": "m", "checked": true },
+        { "hangul": "ㅂ", "roman": "b/p", "checked": true },
+        { "hangul": "ㅅ", "roman": "s", "checked": true },
+        { "hangul": "ㅇ", "roman": "ng", "checked": true },
+        { "hangul": "ㅈ", "roman": "j", "checked": true },
+        { "hangul": "ㅊ", "roman": "ch", "checked": true },
+        { "hangul": "ㅋ", "roman": "k", "checked": true },
+        { "hangul": "ㅌ", "roman": "t", "checked": true },
+        { "hangul": "ㅍ", "roman": "p", "checked": true },
+        { "hangul": "ㅎ", "roman": "h", "checked": true }
+    ],
+    "vowels": [
+        { "hangul": "ㅏ", "roman": "a", "checked": true },
+        { "hangul": "ㅑ", "roman": "ya", "checked": true },
+        { "hangul": "ㅓ", "roman": "eo", "checked": true },
+        { "hangul": "ㅕ", "roman": "yeo", "checked": true },
+        { "hangul": "ㅗ", "roman": "o", "checked": true },
+        { "hangul": "ㅛ", "roman": "yo", "checked": true },
+        { "hangul": "ㅜ", "roman": "u", "checked": true },
+        { "hangul": "ㅠ", "roman": "yu", "checked": true },
+        { "hangul": "ㅡ", "roman": "eu", "checked": true },
+        { "hangul": "ㅣ", "roman": "i", "checked": true }
+    ],
+    "doubleConsonants": [
+        { "hangul": "ㄲ", "roman": "kk", "checked": false },
+        { "hangul": "ㄸ", "roman": "tt", "checked": false },
+        { "hangul": "ㅃ", "roman": "pp", "checked": false },
+        { "hangul": "ㅆ", "roman": "ss", "checked": false },
+        { "hangul": "ㅉ", "roman": "jj", "checked": false }
+    ],
+    "compoundVowels": [
+        { "hangul": "ㅐ", "roman": "ae", "checked": false },
+        { "hangul": "ㅒ", "roman": "yae", "checked": false },
+        { "hangul": "ㅔ", "roman": "e", "checked": false },
+        { "hangul": "ㅖ", "roman": "ye", "checked": false },
+        { "hangul": "ㅘ", "roman": "wa", "checked": false },
+        { "hangul": "ㅙ", "roman": "wae", "checked": false },
+        { "hangul": "ㅚ", "roman": "oe", "checked": false },
+        { "hangul": "ㅝ", "roman": "wo", "checked": false },
+        { "hangul": "ㅞ", "roman": "we", "checked": false },
+        { "hangul": "ㅟ", "roman": "wi", "checked": false },
+        { "hangul": "ㅢ", "roman": "ui", "checked": false }
+    ]
+}

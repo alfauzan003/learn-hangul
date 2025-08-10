@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Latihan Hangul</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="practice-mode">
+                <div class="word-display">
+                    <div class="label">NEW WORD</div>
+                    <div class="hangul-word" id="hangulWord">...</div>
+                    <button class="audio-btn" id="playAudioBtn">
+                        🔊 Dengar
+                    </button>
+                </div>
+
+                <div class="input-section">
+                    <div class="label">ROMANIZATION</div>
+                    <input
+                        type="text"
+                        id="romanizationInput"
+                        class="romanization-input"
+                        placeholder="Ketik romanisasi..."
+                        autocomplete="off"
+                    />
+                    <div class="attempts-indicator" id="attemptsIndicator">
+                        <div class="attempt-dot"></div>
+                        <div class="attempt-dot"></div>
+                        <div class="attempt-dot"></div>
+                    </div>
+                </div>
+
+                <div id="feedback" class="feedback hidden"></div>
+
+                <button id="nextBtn" class="next-btn hidden">Next →</button>
+
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-value" id="correctCount">0</div>
+                        <div class="stat-label">BENAR</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="totalCount">0</div>
+                        <div class="stat-label">TOTAL</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="streakCount">0</div>
+                        <div class="stat-label">STREAK</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="settings-btn" id="settingsBtn">⚙️</button>
+
+        <div id="settingsModal" class="settings-modal">
+            <div class="settings-content">
+                <div class="settings-header">
+                    <h2 class="settings-title">Pengaturan Huruf</h2>
+                    <button class="close-btn" id="closeSettingsBtn">×</button>
+                </div>
+
+                <div class="section-title">Konsonan Dasar</div>
+                <div class="letter-grid" id="consonantsGrid"></div>
+
+                <div class="section-title">Vokal Dasar</div>
+                <div class="letter-grid" id="vowelsGrid"></div>
+
+                <div class="section-title">Konsonan Ganda</div>
+                <div class="letter-grid" id="doubleConsonantsGrid"></div>
+
+                <div class="section-title">Vokal Gabungan</div>
+                <div class="letter-grid" id="compoundVowelsGrid"></div>
+
+                <button class="btn-primary" id="saveSettingsBtn">
+                    Simpan Pengaturan
+                </button>
+            </div>
+        </div>
+
+        <script type="module" src="js/app.js"></script>
+    </body>
+</html>

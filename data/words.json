@@ -1,0 +1,22 @@
+[
+    { "hangul": "침", "roman": "chim", "meaning": "spit" },
+    { "hangul": "물", "roman": "mul", "meaning": "water" },
+    { "hangul": "밥", "roman": "bap", "meaning": "rice" },
+    { "hangul": "집", "roman": "jip", "meaning": "house" },
+    { "hangul": "책", "roman": "chaek", "meaning": "book" },
+    { "hangul": "사람", "roman": "saram", "meaning": "person" },
+    { "hangul": "하늘", "roman": "haneul", "meaning": "sky" },
+    { "hangul": "나무", "roman": "namu", "meaning": "tree" },
+    { "hangul": "꽃", "roman": "kkot", "meaning": "flower" },
+    { "hangul": "고양이", "roman": "goyangi", "meaning": "cat" },
+    { "hangul": "개", "roman": "gae", "meaning": "dog" },
+    { "hangul": "학교", "roman": "hakgyo", "meaning": "school" },
+    { "hangul": "친구", "roman": "chingu", "meaning": "friend" },
+    { "hangul": "음식", "roman": "eumsik", "meaning": "food" },
+    { "hangul": "커피", "roman": "keopi", "meaning": "coffee" },
+    { "hangul": "빵", "roman": "ppang", "meaning": "bread" },
+    { "hangul": "우유", "roman": "uyu", "meaning": "milk" },
+    { "hangul": "시간", "roman": "sigan", "meaning": "time" },
+    { "hangul": "돈", "roman": "don", "meaning": "money" },
+    { "hangul": "전화", "roman": "jeonhwa", "meaning": "phone" }
+]
