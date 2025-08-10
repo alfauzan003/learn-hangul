@@ -82,10 +82,7 @@ export function checkAnswer() {
             streakCount = 0;
             updateStats();
         } else {
-            setFeedback(
-                "incorrect",
-                `Salah! Coba lagi (${3 - attempts} kesempatan lagi)`
-            );
+            setFeedback("incorrect", `Salah! Coba lagi`);
             input.className = "romanization-input incorrect";
             setTimeout(() => {
                 input.value = "";
@@ -108,17 +105,96 @@ function getFilteredWords() {
         });
     });
 
+    if (!enabledLetters.length) return [];
+
     return words.filter((word) => {
-        const chars = word.hangul.split("");
-        return chars.every(
-            (char) => enabledLetters.includes(char) || isHangulSyllable(char)
-        );
+        const decomposed = [...word.hangul].flatMap(decomposeHangul);
+        return decomposed.every((ch) => enabledLetters.includes(ch));
     });
 }
 
-function isHangulSyllable(char) {
-    const code = char.charCodeAt(0);
-    return code >= 0xac00 && code <= 0xd7af;
+function decomposeHangul(syllable) {
+    const baseCode = syllable.charCodeAt(0) - 0xac00;
+    const initialConsonants = [
+        "ㄱ",
+        "ㄲ",
+        "ㄴ",
+        "ㄷ",
+        "ㄸ",
+        "ㄹ",
+        "ㅁ",
+        "ㅂ",
+        "ㅃ",
+        "ㅅ",
+        "ㅆ",
+        "ㅇ",
+        "ㅈ",
+        "ㅉ",
+        "ㅊ",
+        "ㅋ",
+        "ㅌ",
+        "ㅍ",
+        "ㅎ",
+    ];
+    const vowels = [
+        "ㅏ",
+        "ㅐ",
+        "ㅑ",
+        "ㅒ",
+        "ㅓ",
+        "ㅔ",
+        "ㅕ",
+        "ㅖ",
+        "ㅗ",
+        "ㅘ",
+        "ㅙ",
+        "ㅚ",
+        "ㅛ",
+        "ㅜ",
+        "ㅝ",
+        "ㅞ",
+        "ㅟ",
+        "ㅠ",
+        "ㅡ",
+        "ㅢ",
+        "ㅣ",
+    ];
+    const finals = [
+        "",
+        "ㄱ",
+        "ㄲ",
+        "ㄳ",
+        "ㄴ",
+        "ㄵ",
+        "ㄶ",
+        "ㄷ",
+        "ㄹ",
+        "ㄺ",
+        "ㄻ",
+        "ㄼ",
+        "ㄽ",
+        "ㄾ",
+        "ㄿ",
+        "ㅀ",
+        "ㅁ",
+        "ㅂ",
+        "ㅄ",
+        "ㅅ",
+        "ㅆ",
+        "ㅇ",
+        "ㅈ",
+        "ㅊ",
+        "ㅋ",
+        "ㅌ",
+        "ㅍ",
+        "ㅎ",
+    ];
+
+    const initial = initialConsonants[Math.floor(baseCode / 588)];
+    const vowel = vowels[Math.floor((baseCode % 588) / 28)];
+    const final = finals[baseCode % 28];
+
+    return final ? [initial, vowel, final] : [initial, vowel];
 }
 
 function updateAttemptsIndicator() {

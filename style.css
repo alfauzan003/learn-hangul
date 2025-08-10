@@ -247,7 +247,7 @@ body {
 
 .letter-checkbox input {
     margin-right: 8px;
-    pointer-events: none;
+    pointer-events: auto;
 }
 
 .letter-checkbox label {
@@ -329,16 +329,19 @@ body {
 }
 
 .audio-btn {
-    background: #2196f3;
+    /* background: #667eea; */
     color: white;
     border: none;
+    position: fixed;
+    top: 50px;
+    right: 50px;
     padding: 10px 20px;
     border-radius: 8px;
     cursor: pointer;
-    margin-top: 10px;
+    /* margin-top: 10px; */
     transition: all 0.3s ease;
 }
 
 .audio-btn:hover {
-    background: #1976d2;
+    background: #5a67d8;
 }

@@ -10,7 +10,7 @@ export function playAudio() {
     if ("speechSynthesis" in window) {
         const utterance = new SpeechSynthesisUtterance(current.hangul);
         utterance.lang = "ko-KR";
-        utterance.rate = 0.8;
+        utterance.rate = 1;
         speechSynthesis.speak(utterance);
     } else {
         alert("Browser Anda tidak mendukung fitur audio");
