@@ -247,7 +247,7 @@ body {
 
 .letter-checkbox input {
     margin-right: 8px;
-    pointer-events: none; /* supaya klik di label kena ke input */
+    pointer-events: none;
 }
 
 .letter-checkbox label {

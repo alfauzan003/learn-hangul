@@ -1,7 +1,3 @@
-// -----------------------------
-// SETTINGS MODULE
-// -----------------------------
-
 export function loadSettingsFromStorage(hangulData) {
     const saved = localStorage.getItem("hangulSettings");
     if (saved) {

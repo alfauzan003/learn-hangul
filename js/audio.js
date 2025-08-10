@@ -1,7 +1,3 @@
-// -----------------------------
-// AUDIO MODULE
-// -----------------------------
-
 import { getCurrentWord } from "./state.js";
 
 export function playAudio() {

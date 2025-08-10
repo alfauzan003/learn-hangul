@@ -1,7 +1,3 @@
-// -----------------------------
-// QUIZ MODULE
-// -----------------------------
-
 let hangulData = {};
 let words = [];
 let currentWord = null;
